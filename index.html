@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shital Kapare | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="Profile.jpg" alt="Shital Kapare" class="header-pic">
+            <h1>Shital Kapare</h1>
+            <p>Web Developer | Student</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#about" data-section="about"><i class="fas fa-user"></i> About</a>
+        <a href="#resume" data-section="resume"><i class="fas fa-file-alt"></i> Resume</a>
+        <a href="#certificates" data-section="certificates"><i class="fas fa-certificate"></i> Certificates</a>
+        <a href="#projects" data-section="projects"><i class="fas fa-code"></i> Projects</a>
+        <a href="#contact" data-section="contact"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+
+    <main>
+        <section id="about" class="active">
+            <h2>About Me</h2>
+            <div class="about-container">
+                <img src="profile.jpg" alt="Shital Kapare" class="profile-pic">
+                <p>Hello! I'm <b>Shital Kapare</b>, an engineering student with a passion for web development. I'm currently learning Java, HTML, CSS, and JavaScript to build responsive and user-friendly web applications. I love creating projects that help me understand real-world tech problems and improve my skills.</p>
+            </div>
+        </section>
+
+        <section id="resume">
+            <h2>My Resume</h2>
+            <a href="Shital Kapare Resume.pdf" download class="gradient-btn"><i class="fas fa-download"></i> Download Resume</a>
+        </section>
+
+        <section id="certificates">
+            <h2>Certificates & Internship</h2>
+            <div class="certificates-grid">
+                <div class="certificate-item">
+                    <img src="Internship Certificate.jpg" alt="Octanate Python Development Internship Certificate">
+                    <p>Python Development Internship</p>
+                </div>
+                <div class="certificate-item">
+                    <img src="Certificate.jpg_page-0001.jpg" alt="ProAzure Data Science Internship Certificate">
+                    <p>Data Science Internship</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <img src="images/calculator.png" alt="Calculator Project">
+                    <h3>Simple Calculator</h3>
+                    <p>A basic calculator created using HTML, CSS, and JavaScript. It can perform addition, subtraction, multiplication, and division.</p>
+                </div>
+                <div class="project">
+                    <img src="images/todo.png" alt="To-Do List Project">
+                    <h3>To-Do List</h3>
+                    <p>A To-Do List web app that allows users to add, complete, and delete tasks. Built with HTML, CSS, and JavaScript. Helped me practice DOM manipulation and event handling.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="https://formspree.io/f/xgvzppjd" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="_replyto" placeholder="Your email" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+                <button type="submit" class="gradient-btn"><i class="fas fa-paper-plane"></i> Send</button>
+            </form>
+        </section>
+    </main>
+
+    <button id="scrollTopBtn" title="Go to top">⬆</button>
+
+    <footer>
+        <p>© 2025 Shital Kapare | Student Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
